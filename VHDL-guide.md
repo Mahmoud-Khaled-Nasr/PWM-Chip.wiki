@@ -91,5 +91,5 @@ You can choose between to styles
 ### Input and Output Ports
 * you can choose between different styles
     * Treat them as signals and use the same style for both
-    * Treat them as constants
+    * Treat them as constants to differentiate between them and signals
     * some people like to add suffix for the port name e.g. data_out, enable_in. Your choice.
