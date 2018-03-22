@@ -61,6 +61,8 @@ begin
     --Code
 end process x; 
 ```
+* Code blocks size
+Make your code blocks (Process, Functions, etc...) specialized, concise as much as possible to increase readability and modularity. 
 ___
 # Naming conventions
 * VHDL isn't Case sensitive language so watch out when you are naming stuff.
@@ -80,7 +82,7 @@ Since the VHDL language isn't case sensitive we can do any of this formats e.g.
     * Full_Adder, Underscore_Separated_Upper_Camel_Case
     * FULL_ADDER, UNDERSCORE_SEPARATED_UPPER_CASE (your code will look very big by the end) 
 ### Processes
-* Add label to every process if you can. If you can't it is because it either do too much work or sometimes too little
+* Add label to every process if you can.
 * Label must be meaningful and related to what the process do
 ### Constants and Generics
 It is agreed to write constants and generics in UNDERSCORE_SEPARATED_UPPER_CASE e.g. 'constant BYTE_SIZE'
@@ -88,8 +90,19 @@ It is agreed to write constants and generics in UNDERSCORE_SEPARATED_UPPER_CASE 
 You can choose between to styles
 * example_signal, underscore_separated_lower_case (this is more preferable because it is consistence with the VHDL built in functions and data types
 * exampleSignal, cammelCase
+
 ### Input and Output Ports
 * you can choose between different styles
     * Treat them as signals and use the same style for both
-    * Treat them as constants to differentiate between them and signals
     * some people like to add suffix for the port name e.g. data_out, enable_in. Your choice.
+
+### Suffix
+Suffix can be used to indicate some property about the signal 
+* _in, _out for input and output ports
+* _d, _dd for delayed signals
+* _v for variables
+* _s for state
+* _f for functions
+* _clk for clock signals
+* _n for negated signs
+* _a for array types
