@@ -28,4 +28,14 @@ One suggested structure which is used in some sense in almost every software fra
 |&nbsp;&nbsp;&nbsp;&nbsp;|-- files used by the project like RAM initialization files\
 |&nbsp;&nbsp;&nbsp;&nbsp;|-- documents needed by the project\
 
+This kind of structure will help you organize your data very nicely.
+
+# What your source code files should look like
+## File Header
+* Header comment should contains any information the reader must know about this file
+** Name of the developer
+** Contact information (Email) of the developer
+** The project or assignment goal e.g. Apertus task 1, PWM Chip using I2C interface
+* License
+** Even if you added a LICENSE file to your project you should include copyright comment in the header of the source file e.g. [Apache 2.0 license header](https://www.apache.org/legal/src-headers.html)
  
