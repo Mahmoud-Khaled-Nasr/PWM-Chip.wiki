@@ -64,12 +64,12 @@ end process x;
 ___
 # Naming conventions
 VHDL isn't Case sensitive language so watch out when you are naming stuff.
-## VHDL reserved words
-Since the VHDL language isn't case sensitive we can do any of this formats e.g.
-* entity, lower case
-* Entity, Upper Case
-* ENTITY, UPPER CASE (Not nice for your fingers will typing, a lot of Caps or Shift pressing)\
-Note the data types and built in functions in VHDL is underscore separated that can give you a pretty good idea about the style of VHDL e.g. rising_edge(), std_logic, etc... 
+## VHDL Reserved Words
+* Note the data types and built in functions in VHDL is underscore separated that can give you a pretty good idea about the style of VHDL e.g. rising_edge(), std_logic, etc...
+* Since the VHDL language isn't case sensitive we can do any of this formats e.g.
+    * entity, lower case
+    * Entity, Upper Case
+    * ENTITY, UPPER CASE (Not nice for your fingers will typing, a lot of Caps or Shift pressing)\ 
 
 ## VHDL Blocks
 ### Entities and Architectures
