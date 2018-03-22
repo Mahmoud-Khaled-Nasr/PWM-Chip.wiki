@@ -11,9 +11,9 @@ ___
 * What we will try here is present the options and give a general guide lines to follow. You have to choose what do you think will work with you the most important this is to be **Consistent** in your code.
 ___
 # What we will talk about?
-* [What your project should look like](what-your-project-should-look-like)
-* What your source code files should look like
-* Naming conventions
+* [What your project should look like](#what-your-project-should-look-like)
+* [What your source code files should look like](#what-your-source-code-files-should-look-like)
+* [Naming conventions](#naming-conventions)
 ___
 # What your project should look like
 The project's structure can help you organize your work, your thoughts and even help your collaboration with others.
